@@ -1,0 +1,26 @@
+1:"$Sreact.fragment"
+2:I[9243,["106","static/chunks/106-93b0277e5e36f1fd.js","177","static/chunks/app/layout-8a088b3a2e779d7c.js"],""]
+3:I[153,["106","static/chunks/106-93b0277e5e36f1fd.js","177","static/chunks/app/layout-8a088b3a2e779d7c.js"],"default"]
+4:I[613,["106","static/chunks/106-93b0277e5e36f1fd.js","177","static/chunks/app/layout-8a088b3a2e779d7c.js"],"default"]
+5:I[7555,[],""]
+6:I[1295,[],""]
+7:I[2344,["106","static/chunks/106-93b0277e5e36f1fd.js","177","static/chunks/app/layout-8a088b3a2e779d7c.js"],"default"]
+8:I[894,[],"ClientPageRoot"]
+9:I[9400,["592","static/chunks/c15bf2b0-a2dc73281155e045.js","378","static/chunks/378-eac92018eae1f35f.js","76","static/chunks/76-119305e3acfad8ab.js","277","static/chunks/277-71c3f08b6b443257.js","974","static/chunks/app/page-ab22974ce1e8fd04.js"],"default"]
+c:I[9665,[],"OutletBoundary"]
+f:I[4911,[],"AsyncMetadataOutlet"]
+11:I[9665,[],"ViewportBoundary"]
+13:I[9665,[],"MetadataBoundary"]
+15:I[8385,["219","static/chunks/app/global-error-4d8b1a01fdcf4aef.js"],"default"]
+:HL["/_next/static/css/4af11e52c8480714.css","style"]
+0:{"P":null,"b":"0V8fZWnoNpPbxHX2aZHs9","p":"","c":["",""],"i":false,"f":[[["",{"children":["__PAGE__",{}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/4af11e52c8480714.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"antialiased","children":[["$","$L2",null,{"id":"orchids-browser-logs","src":"https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/scripts/orchids-browser-logs.js","strategy":"afterInteractive","data-orchids-project-id":"de322f4b-7bfa-48cb-922f-28b7b90e1fab"}],["$","$L3",null,{}],["$","$L2",null,{"src":"https://slelguoygbfzlpylpxfs.supabase.co/storage/v1/object/public/scripts//route-messenger.js","strategy":"afterInteractive","data-target-origin":"*","data-message-type":"ROUTE_CHANGE","data-include-search-params":"true","data-only-in-iframe":"true","data-debug":"true","data-custom-data":"{\"appName\": \"YourApp\", \"version\": \"1.0.0\", \"greeting\": \"hi\"}"}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}],["$","$L7",null,{}]]}]}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","$L8",null,{"Component":"$9","searchParams":{},"params":{},"promises":["$@a","$@b"]}],null,["$","$Lc",null,{"children":["$Ld","$Le",["$","$Lf",null,{"promise":"$@10"}]]}]]}],{},null,false]},null,false],["$","$1","h",{"children":[null,["$","$1","KjxWxkxj--EdAa5LX8lYov",{"children":[["$","$L11",null,{"children":"$L12"}],null]}],["$","$L13",null,{"children":"$L14"}]]}],false]],"m":"$undefined","G":["$15",[]],"s":false,"S":true}
+16:"$Sreact.suspense"
+17:I[4911,[],"AsyncMetadata"]
+a:{}
+b:{}
+14:["$","div",null,{"hidden":true,"children":["$","$16",null,{"fallback":null,"children":["$","$L17",null,{"promise":"$@18"}]}]}]
+e:null
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+d:null
+10:{"metadata":[["$","title","0",{"children":"Krafty Lumin | Craft & Light"}],["$","meta","1",{"name":"description","content":"Creative production, visual storytelling, and game development with clarity and restraint."}],["$","link","2",{"rel":"icon","href":"/favicon.ico","type":"image/x-icon","sizes":"16x16"}]],"error":null,"digest":"$undefined"}
+18:{"metadata":"$10:metadata","error":null,"digest":"$undefined"}
